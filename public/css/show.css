@@ -1,0 +1,157 @@
+/*
+   BASE
+*/
+
+:root {
+    --primary: #2FAF9B;
+    --price: #2FAF9B;
+    --text-main: #111827;
+    --text-muted: #6b7280;
+    --border: #e5e7eb;
+    --bg-soft: #f9fafb;
+    --shadow-md: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.product-show {
+    padding: 32px 0 64px;
+    color: var(--text-main);
+}
+
+.product-gallery {
+    background-color: var(--bg-soft);
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-gallery img {
+    max-width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+}
+
+.product-title {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.rating {
+    font-size: 14px;
+    color: #f59e0b;
+    margin-bottom: 6px;
+}
+
+.stock {
+    font-size: 14px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.seller-info {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.seller-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.seller-reputation {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-left: 4px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.tags span {
+    background-color: var(--bg-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.product-about {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.product-about h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.product-about p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.buy-box {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+    background-color: #fff;
+}
+
+.old-price {
+    font-size: 14px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--price);
+}
+
+.pix {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.product-quantity {
+    margin-bottom: 12px;
+}
+
+.quantity-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.available-stock {
+    color: var(--text-muted);
+}
+
+.product-quantity select {
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    padding: 0 10px;
+}
+
+.owner-actions {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
